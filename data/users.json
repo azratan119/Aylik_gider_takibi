@@ -1,0 +1,8 @@
+[
+    {
+        "id": "usr_demo01",
+        "username": "demo",
+        "display_name": "Demo Kullanıcı",
+        "password_hash": "$2b$10$oJAgxNhROQkcW0uudhlCRulnuFKrFFbyUfBRXI.EMYTX7tp9ry6GK"
+    }
+]

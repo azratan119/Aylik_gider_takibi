@@ -1,0 +1,84 @@
+/* Özel görünüm: Bootstrap'in üstüne eklenen stiller */
+:root {
+    --main: #4f46e5;
+    --main-dark: #3730a3;
+}
+body {
+    background: linear-gradient(180deg, #eef2ff 0%, #f8fafc 40%);
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: #1e293b;
+}
+
+/* Üst menü */
+.navbar-custom {
+    background: linear-gradient(90deg, var(--main-dark), var(--main));
+    box-shadow: 0 2px 12px rgba(79, 70, 229, 0.35);
+}
+.navbar-custom .navbar-brand { font-weight: 700; letter-spacing: 0.3px; }
+
+/* Genel kartlar */
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.07);
+}
+.btn { border-radius: 8px; }
+.form-control, .form-select { border-radius: 8px; }
+.form-control:focus, .form-select:focus {
+    border-color: var(--main);
+    box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.15);
+}
+.btn-primary { background: var(--main); border-color: var(--main); }
+.btn-primary:hover { background: var(--main-dark); border-color: var(--main-dark); }
+.alert { border: none; border-radius: 12px; }
+
+/* Sayfa başlığı */
+.page-title { font-weight: 700; margin-bottom: 0; }
+.page-sub { color: #64748b; margin-bottom: 0; }
+
+/* Özet kutuları */
+.stat-card { color: #fff; padding: 18px; position: relative; overflow: hidden; }
+.stat-card .stat-icon { position: absolute; right: 14px; top: 10px; font-size: 2rem; opacity: 0.3; }
+.stat-card .stat-label { font-size: 0.85rem; opacity: 0.9; }
+.stat-card .stat-value { font-size: 1.5rem; font-weight: 700; }
+.stat-blue   { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+.stat-purple { background: linear-gradient(135deg, #7c3aed, #a855f7); }
+.stat-green  { background: linear-gradient(135deg, #059669, #10b981); }
+.stat-orange { background: linear-gradient(135deg, #ea580c, #f59e0b); }
+
+/* Uyarı kutuları */
+.alert-item { border-left: 5px solid; font-weight: 500; }
+.alert-item.alert-danger  { border-left-color: #dc2626; }
+.alert-item.alert-warning { border-left-color: #f59e0b; }
+
+/* Kayıt kartları */
+.item-card { border-left: 6px solid #10b981; transition: transform 0.15s, box-shadow 0.15s; height: 100%; }
+.item-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(15, 23, 42, 0.12); }
+.item-ok      { border-left-color: #10b981; }
+.item-soon    { border-left-color: #f59e0b; }
+.item-overdue { border-left-color: #dc2626; }
+.item-paused  { border-left-color: #94a3b8; opacity: 0.65; }
+.item-card h5 { font-weight: 600; }
+.item-price { font-size: 1.25rem; font-weight: 700; color: var(--main-dark); }
+.days-ok { color: #059669; font-weight: 600; }
+.days-soon { color: #d97706; font-weight: 700; }
+.days-overdue { color: #dc2626; font-weight: 700; }
+.badge-cat { background: #e0e7ff; color: var(--main-dark); font-weight: 500; }
+
+/* Liste görünümü */
+.list-view .item-col { flex: 0 0 100%; max-width: 100%; width: 100%; }
+.list-view .item-card { height: auto; }
+
+/* Seçili görünüm butonu */
+.btn-view.active { background: var(--main); color: #fff; border-color: var(--main); }
+
+/* Giriş sayfası */
+.login-card { padding: 32px; border-top: 5px solid var(--main); }
+.login-icon { font-size: 2.5rem; text-align: center; }
+
+/* Boş liste */
+.empty-box { text-align: center; padding: 40px; background: #fff; border-radius: 14px;
+             border: 2px dashed #cbd5e1; color: #64748b; }
+
+footer.site-footer { text-align: center; color: #94a3b8; font-size: 0.85rem; padding: 30px 0 20px; }
